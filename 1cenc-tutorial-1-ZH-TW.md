@@ -91,7 +91,7 @@
 如果你希望使用 VapourSynth 濾鏡，並且使用 64bit 操作系統，則完成這步。
 
 1cenc 附帶的濾鏡不一定相容最新版的 VapourSynth，求穩則避；但考慮到新版本性能往往更好，因此同樣推薦。
-- 已驗證的環境：Python 3.13.7，3.14.7；VapourSynth Core R71，R73
+- 已驗證的環境：Python 3.13.7，3.14.7；VapourSynth Core R71，R73，R74
 
 > 若新版 VapourSynth 遇到相容性問題，請使用 [GitHub Issues](https://github.com/iAvoe/OneColumnEncoder/issues) 匯報
 
@@ -121,20 +121,29 @@ VapourSynth 基於 Python 環境運行，根據下表或直接使用 3.14.x 版�
 
 > 注意截圖中的安裝程式提示了“(64 bit)”的字樣，如果沒顯示，則回到下載頁面看看是否點錯了
 
-### 下載
+### 安裝
+
+> **R74+ 變更：**`vspipe.exe`（以及 `vapoursynth.exe`）不再安裝到 `C:\Program Files\VapourSynth`，而是放入 Python 的 `Scripts` 資料夾（如 `C:\Python313\Scripts\vspipe.exe`）；濾鏡同樣從 `<Python>\Lib\site-packages\vapoursynth\plugins` 自動載入，不再讀取舊的 `plugins` 目錄
+
+**方式一——pip（R74+ 推薦）：**
+
+1. 執行 `pip install vapoursynth`，再執行 `vapoursynth config`
+2. 打開 CMD 或 PowerShell，執行 `vspipe --version` 驗證——`vspipe.exe` 位於 Python 的 `Scripts` 資料夾，由於已勾選 Add python.exe to Path，可直接調用
+
+> 若其他程式找不到該 VapourSynth 安裝，可執行 `vapoursynth register-legacy-install` 將安裝資訊寫入登錄檔
+
+**方式二——Windows 安裝程式（R73 及更早；R74+ 仍提供）：**
 
 - [VapourSynth 發布頁（GitHub）](https://github.com/vapoursynth/vapoursynth/releases)
   - Portable：行動版，需要手動完成安裝步驟（添加系統變數等），建議不用
 
 <img src="./img-all/tools/VapourSynth-R73.png" alt="VapourSynth 發布頁" width=800 />
 
-### 安裝
-
 <img src="./img-all/tools/VapourSynth-R73-Install.png" alt="VS 安裝" width=900 />
 
 1. 安裝 VapourSynth，在安裝界面第二頁會列出系統存在的 Python 環境
     - 如果沒列出之前安裝的 Python 則重做
-2. 打開 CMD 或 PowerShell，運行 `vspipe --version` 驗證
+2. 打開 CMD 或 PowerShell，執行 `vspipe --version` 驗證（R73 及更早：`vspipe.exe` 位於 `C:\Program Files\VapourSynth`）
 
 ---
 
@@ -166,13 +175,16 @@ C:\Program Files (x86)\AviSynth+
 └── plugins64+
     └── LSMASHSource.dll  ← 64bit
 
-C:\Program Files\VapourSynth
+C:\Program Files\VapourSynth            （R73 及更早）
  ├── ...
  ├── plugins
  │   └── LSMASHSource.dll ← 32/64bit
  ├── python
  ├── sdk
  └── vsrepo
+
+C:\Python313\Lib\site-packages\vapoursynth\plugins   （R74+，pip 安裝）
+ └── LSMASHSource.dll ← 32/64bit
 ```
 
 ---

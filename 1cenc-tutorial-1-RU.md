@@ -90,7 +90,7 @@
 Если вы хотите использовать фильтры VapourSynth и используете 64-битную ОС, выполните этот шаг.
 
 Фильтры, поставляемые с 1cenc, могут не быть совместимы с последней версией VapourSynth; если важна стабильность, лучше пропустить. Однако, учитывая, что новые версии часто имеют лучшую производительность, мы всё равно рекомендуем их.
-- Проверенные окружения: Python 3.13.7, 3.14.7; VapourSynth Core R71, R73
+- Проверенные окружения: Python 3.13.7, 3.14.7; VapourSynth Core R71, R73, R74
 
 > Если новая версия VapourSynth столкнётся с проблемами совместимости, сообщите через [GitHub Issues](https://github.com/iAvoe/OneColumnEncoder/issues)
 
@@ -98,6 +98,13 @@
 
 VapourSynth работает на базе окружения Python; используйте таблицу ниже или напрямую версию 3.14.x
 - [Загрузка Python — Windows](https://www.python.org/downloads/windows/)
+
+| VapourSynth | Поддерживаемый Python на Windows |
+| --- | --- |
+| **R71**     | *3.8, 3.13*  |
+| **R72**     | *3.8, 3.12+* |
+| **R73**     | *3.8, 3.12+* |
+| **R74→R80** | *3.12+*      |
 
 | Тип | Описание | Область применения | Рекомендуется |
 | --- | --- | --- | --- |
@@ -114,20 +121,29 @@ VapourSynth работает на базе окружения Python; испол
 
 > Примечание: если в скриншоте установщика отображается "(64 bit)", значит всё правильно. Если не отображается — вернитесь на страницу загрузки и проверьте, не выбрали ли вы не ту версию.
 
-### Загрузка
+### Установка
+
+> **Изменение в R74+:** `vspipe.exe` (и `vapoursynth.exe`) больше не устанавливаются в `C:\Program Files\VapourSynth`; они размещаются в папке `Scripts` Python (например, `C:\Python313\Scripts\vspipe.exe`). Плагины также автоматически загружаются из `<Python>\Lib\site-packages\vapoursynth\plugins` вместо старой папки `plugins`
+
+**Способ 1 — pip (рекомендуется для R74+):**
+
+1. Выполните `pip install vapoursynth`, затем `vapoursynth config`
+2. Откройте CMD или PowerShell и выполните `vspipe --version` для проверки — `vspipe.exe` находится в папке `Scripts` Python и вызывается напрямую, поскольку галочка "Add python.exe to Path" установлена
+
+> Если другие программы не находят эту установку VapourSynth, выполните `vapoursynth register-legacy-install`, чтобы записать информацию об установке в реестр
+
+**Способ 2 — установщик Windows (R73 и ранее; для R74+ также доступен):**
 
 - [Страница релизов VapourSynth (GitHub)](https://github.com/vapoursynth/vapoursynth/releases)
   - Portable: портативная версия, требует ручной установки (добавление системных переменных и т.д.); не рекомендуется
 
 <img src="./img-all/tools/VapourSynth-R73.png" alt="Страница релизов VapourSynth" width=800 />
 
-### Установка
-
 <img src="./img-all/tools/VapourSynth-R73-Install.png" alt="Установка VS" width=900 />
 
 1. Установите VapourSynth; на второй странице установщика будут перечислены Python-окружения, обнаруженные в системе
     - Если ранее установленный Python не отображается, повторите установку
-2. Откройте CMD или PowerShell и выполните `vspipe --version` для проверки
+2. Откройте CMD или PowerShell и выполните `vspipe --version` для проверки (R73 и ранее: `vspipe.exe` находится в `C:\Program Files\VapourSynth`)
 
 ---
 
@@ -159,13 +175,16 @@ C:\Program Files (x86)\AviSynth+
 └── plugins64+
     └── LSMASHSource.dll  ← 64bit
 
-C:\Program Files\VapourSynth
+C:\Program Files\VapourSynth            (R73 и ранее)
  ├── ...
  ├── plugins
  │   └── LSMASHSource.dll ← 32/64bit
  ├── python
  ├── sdk
  └── vsrepo
+
+C:\Python313\Lib\site-packages\vapoursynth\plugins   (R74+, установка через pip)
+ └── LSMASHSource.dll ← 32/64bit
 ```
 
 ---

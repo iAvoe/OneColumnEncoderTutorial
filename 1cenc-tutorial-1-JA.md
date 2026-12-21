@@ -92,7 +92,7 @@ AviSynth+ をインストールします。AviSynth+ Base のみをインスト�
 VapourSynth フィルターを使用し、かつ 64bit OS を使用している場合は、この手順を行ってください。
 
 1cenc に付属するフィルターは最新版の VapourSynth と互換性がない場合がありますが、安定を重視するなら避けるべきです。ただし、新バージョンは性能が良い傾向にあるため、同様に推奨されます。
-- 確認済み環境：Python 3.13.7、3.14.7；VapourSynth Core R71、R73
+- 確認済み環境：Python 3.13.7、3.14.7；VapourSynth Core R71、R73、R74
 
 > 新版 VapourSynth で互換性の問題が発生した場合は、[GitHub Issues](https://github.com/iAvoe/OneColumnEncoder/issues) まで報告してください。
 
@@ -122,20 +122,29 @@ VapourSynth は Python 環境上で動作します。以下の表を参照する
 
 > インストールプログラムのスクリーンショットに "(64 bit)" と表示されている場合、正しいバージョンです。表示されていない場合は、ダウンロードページに戻って間違えていないか確認してください。
 
-### ダウンロード
+### インストール
+
+> **R74+ の変更：**`vspipe.exe`（および `vapoursynth.exe`）は `C:\Program Files\VapourSynth` にインストールされず、Python の `Scripts` フォルダー（例：`C:\Python313\Scripts\vspipe.exe`）に配置されます。フィルターも同様に `<Python>\Lib\site-packages\vapoursynth\plugins` から自動読み込みされ、旧 `plugins` ディレクトリは読み込まれません
+
+**方法1——pip（R74+ 推奨）：**
+
+1. `pip install vapoursynth` を実行し、続いて `vapoursynth config` を実行
+2. CMD または PowerShell を開き、`vspipe --version` を実行して確認——`vspipe.exe` は Python の `Scripts` フォルダーにあり、"Add python.exe to Path" にチェック済みであればそのまま呼び出せます
+
+> 他のプログラムがこの VapourSynth のインストールを見つけられない場合は、`vapoursynth register-legacy-install` を実行してインストール情報をレジストリに書き込めます
+
+**方法2——Windows インストーラー（R73 以前；R74+ でも提供されています）：**
 
 - [VapourSynth リリースページ（GitHub）](https://github.com/vapoursynth/vapoursynth/releases)
   - Portable：ポータブル版で、手動でインストール手順（システム変数の追加など）が必要です。推奨しません。
 
 <img src="./img-all/tools/VapourSynth-R73.png" alt="VapourSynth リリースページ" width=800 />
 
-### インストール
-
 <img src="./img-all/tools/VapourSynth-R73-Install.png" alt="VS インストール" width=900 />
 
 1. VapourSynth をインストールします。インストール画面の 2 ページ目に、システムに存在する Python 環境が一覧表示されます。
      - 以前にインストールした Python が一覧にない場合は、やり直してください。
-2. CMD または PowerShell を開き、`vspipe --version` を実行して確認します。
+2. CMD または PowerShell を開き、`vspipe --version` を実行して確認します（R73 以前：`vspipe.exe` は `C:\Program Files\VapourSynth` にあります）
 
 ---
 
@@ -167,13 +176,16 @@ C:\Program Files (x86)\AviSynth+
 └── plugins64+
     └── LSMASHSource.dll  ← 64bit
 
-C:\Program Files\VapourSynth
+C:\Program Files\VapourSynth            （R73 以前）
  ├── ...
  ├── plugins
  │   └── LSMASHSource.dll ← 32/64bit
  ├── python
  ├── sdk
  └── vsrepo
+
+C:\Python313\Lib\site-packages\vapoursynth\plugins   （R74+、pip インストール）
+ └── LSMASHSource.dll ← 32/64bit
 ```
 
 ---
