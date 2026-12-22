@@ -427,6 +427,9 @@ DISC4 BDMV/STREAM/
     - Здесь решено, что добавлять больше нечего.
 
 **Final Playlist:**
+
+На изображении показан Final Playlist аниме (1 том, 6 серий), а не пример с концертом.
+
 <img src="./img2-all/ru/4-BDPlaylistSelector-1.png" alt="Выбор списка Blu-ray 2" width=700 />
 
 **Импорт очереди завершён:**

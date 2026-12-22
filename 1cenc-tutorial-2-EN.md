@@ -437,6 +437,8 @@ A tool for quickly importing the feature from a Blu-ray disc structure in Queue 
 
 **Final Playlist:**
 
+The image shows the final playlist for an anime series (6-episode-volume), not the current concert example.
+
 <img src="./img2-all/en/4-BDPlaylistSelector-1.png" alt="Blu-ray playlist selector 2" width=700 />
 
 **Queue import complete:**

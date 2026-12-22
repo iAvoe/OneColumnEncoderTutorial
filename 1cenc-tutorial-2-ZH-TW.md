@@ -442,6 +442,8 @@ DISC4 BDMV/STREAM/
 
 **最終播放列表：**
 
+圖中為一個動畫番劇（單卷、共 6 集）的最終播放列表，不是當前的演唱會例子。
+
 <img src="./img2-all/zh-cn/4-BDPlaylistSelector-1.png" alt="藍光播放列表選擇器 2" width=750 />
 
 **完成隊列導入：**

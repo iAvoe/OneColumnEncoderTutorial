@@ -439,6 +439,8 @@ Playlist の構成方法と用途に基づき、一般的な構造は次のよ�
 
 **Final Playlist:**
 
+図は現在のコンサート例ではなく、アニメ（1 巻・全 6 話）の Final Playlist です。
+
 <img src="./img2-all/ja/4-BDPlaylistSelector-1.png" alt="Blu-ray プレイリストセレクター 2" width=700 />
 
 **キューのインポート完了：**

@@ -442,6 +442,8 @@ DISC4 BDMV/STREAM/
 
 **最终播放列表：**
 
+图中为一个动画番剧（单卷、共 6 集）的最终播放列表，不是当前的演唱会例子。
+
 <img src="./img2-all/zh-cn/4-BDPlaylistSelector-1.png" alt="蓝光播放列表选择器 2" width=750 />
 
 **完成队列导入：**
