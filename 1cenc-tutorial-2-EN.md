@@ -482,24 +482,31 @@ Used to re-episode N input videos into M output videos (virtual concatenation + 
 
 <img src="./img2-all/en/7-RepartConfModal.png" alt="Repart editor" width=650 />
 
-- Top: virtual overall timeline, formed by joining the input sources at the lower left in order
-  - Vertical lines: split lines, producing the final video queue
-- Middle: split-line editing tools for adding, moving, deleting, and fine-tuning split positions
-- Bottom: output queue list, updated when split lines change; order can be adjusted manually when split lines stay fixed
-- Right: multi-frame preview for confirming split positions, rendered whenever any split line is selected
+- Top: history stack and multi-frame preview
+- Bottom: separator line tools, for adding, moving, deleting and accurately placing separator lines
+  - Timeline zoom: To zoom the timeline, allowing more coarse or precise controls
+  - Separator lines (4 types): Separator, ripple left delete, ripple right delete and chapter line
+    - Separator: Split its left and right side into 2 output video streams
+    - Ripple left delete: block left side video streams
+    - Ripple right delete: block right side video streams
+    - Chapter line: not splitting, shows the imported Blu-ray chapters, and can be used for preview bookmarking
 
-**Basic operations**
-- **Blu-ray playlist import:** chapter information is converted into split lines — keep or remove them depending on whether splitting is needed
-- **Regular import:** enter the timestamp of each real split into the split-line editor and click Add (or double-click an approximate timeline position, then refine it)
-- Double-click empty timeline space to add a new split line
-- Drag split lines for approximate moves, but they cannot cross neighboring split lines
+##### Basic controls
 
-**Deciding whether to keep split lines**
-Using the concert source above as an example:
-- Preview → the venue lights go out at a split line — presumably split by song
-  - Confirm by playback inspection, then split according to episode needs
-- Some split lines sit very close together → preview inspection → black-screen content — presumably short breaks and stage preparation
-  - Keep the split lines, so these segments can be excluded from the output list
+1. Double-click the “Output Episodes” timeline to add a separator line
+2. Left-click a separator line, or dragging would trigger an preview update
+3. Right-click a separator line to change its type
+   <img src="./img2-all/en/7-RepartConfModal-1.png" alt="Repart editor 2" width=650 />
+4. Utilize ripple-delete lines to exclude unwanted video partitions
+    - It's very likely to encounter blank video content where dense Blu-ray-borne chapter lines cluster, these blanks may recur regularly due to the similar length of each episode. These are the actual episode breakpoints.
+    - You may change the chapter line into ripple deletes to exclude these blanks
+    - You may exclude all the OP and EDs, creating a non-stop full episide stream (not recommended)
+5. Utilize separator lines to (re)define breakpoints
+    - You may insert or change the chapter line into separator lines to correct episode partitions
+    - You may separate a concert session into individual songs
+6. Click items in "Edit History" to switch to any history editing state
+
+<img src="./img2-all/en/7-RepartConfModal-2.png" alt="Repart editor 3" width=650 />
 
 ---
 
