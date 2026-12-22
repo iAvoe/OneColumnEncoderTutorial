@@ -1,6 +1,6 @@
 # 1cenc 基本流程使用教學
 
-本文件面向入門群體，用於說明從下載到開始壓製影片的完整流程順序。注意截圖 UI 源自舊版，可能與當前界面不一致。
+本文件面向入門群體，用於說明從下載到開始壓製影片的完整流程順序。
 
 ## 下載與“安裝”
 
@@ -445,5 +445,4 @@ C:\Python313\Lib\site-packages\vapoursynth\plugins   （R74+，pip 安裝）
 
 ## 基本流程教學完
 
-**如何回饋問題**
-- 通過 [GitHub Issues](https://github.com/iAvoe/OneColumnEncoder/issues) 或 [NazoRip 項目評論區](https://nazorip.site/archives/1593/) 可以回饋。回饋前請確認問題著實歸咎於 1cenc，最好有截圖、運行日誌拷貝、ffprobe 日誌之類的輔助資訊，以便排查。
+**如何回饋問題**：見 README 的 [Reporting Issues](./README.md#reporting-issues)。

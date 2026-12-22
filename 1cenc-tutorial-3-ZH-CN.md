@@ -213,5 +213,4 @@ private static string? BuildAudioMuxArgs(EncodingAudioMuxMode mode) => mode swit
 
 ## 专家级教程完
 
-**如何反馈问题**
-- [GitHub Issues](https://github.com/iAvoe/OneColumnEncoder/issues) 或 [NazoRip 项目评论区](https://nazorip.site/archives/1593/) 可以反馈。反馈前请确认问题着实归咎于 1cenc，最好有截图、运行日志拷贝、ffprobe 日志之类的辅助信息，以便排查。
+**如何反馈问题**：见 README 的 [Reporting Issues](./README.md#reporting-issues)。

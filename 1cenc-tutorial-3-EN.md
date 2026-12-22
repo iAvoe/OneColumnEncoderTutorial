@@ -1,6 +1,6 @@
 # 1cenc Professional Workflow Tutorial
 
-This document breaks down settings and general principles in video filtering and encoding worflow and settings.
+This document breaks down settings and general principles in video filtering and encoding workflow and settings.
 
 ---
 
@@ -87,7 +87,7 @@ Color conversions involve floating-point math and divisions, which can introduce
 ## Encoding Mechanics
 
 ### The Core Trade-Off
-Encoding video, balances 3 competing factors: **Speed**, **Small File**, and **Image Clarity**. You can typically optimize for only 2 at the expense of the third.
+Video encoding balances 3 competing factors: **Speed**, **Small File**, and **Image Clarity**. You can typically optimize for only 2 at the expense of the third.
 ```
  [Target]    → Bigger ←     [Target]
 Fast-quick      File      Image clarity
@@ -105,7 +105,7 @@ Fast-quick      File      Image clarity
 
 ### Hardware vs. Software Encoding
 
-**Hardware Encoder (ASIC):** Uses dedicated circuits on the chip to accelerate encoding. However, chip area is limited, and ASIC codec involve trade-offs with other hardware resources. Hardware encoders may offer lower compression efficiency or image quality at the same bitrate.
+**Hardware Encoder (ASIC):** Uses dedicated circuits on the chip to accelerate encoding. However, chip area is limited, and ASIC codecs involve trade-offs with other hardware resources. Hardware encoders may offer lower compression efficiency or image quality at the same bitrate.
 
 **Software Encoder (CPU/GPU-based):** Uses programmable processors to execute encoding algorithms. It is generally slower than dedicated hardware encoding, but offers greater control and can achieve better quality at the same bitrate or smaller files at the same quality.
 
@@ -181,7 +181,7 @@ Fast-quick      File      Image clarity
 <img src="./img-ru/10-Settings.png" alt="Настройки" width=480 />
 <img src="./img-cn/10-Settings.png" alt="設置" width=480 />
 
-1cenc uses ffmpeg to encode audio, modes can be seen from source code snipet:
+1cenc uses ffmpeg to encode audio, modes can be seen from source code snippet:
 
 ```csharp
 /// <summary>
@@ -222,7 +222,6 @@ private static string? BuildAudioMuxArgs(EncodingAudioMuxMode mode) => mode swit
 
 ---
 
-## Professional Workdlow Tutorial Complete
+## Professional Workflow Tutorial Complete
 
-**How to Report Issues**
-- You can report issues via [GitHub Issues](https://github.com/iAvoe/OneColumnEncoder/issues) or the [NazoRip comment section](https://nazorip.site/archives/1593/). Before reporting, please verify the issue is caused by 1cenc. It is best to include screenshots, runtime log copies, ffprobe logs, or other auxiliary information to aid troubleshooting.
+**How to Report Issues**: see [Reporting Issues](./README.md#reporting-issues).

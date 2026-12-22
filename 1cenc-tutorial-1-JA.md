@@ -1,6 +1,6 @@
 # 1cenc 基本ワークフローチュートリアル
 
-このドキュメントは初心者を対象としており、ダウンロードからエンコードまでのワークフローを説明します。スクリーンショットは過去撮影のものであり、現在の UI と異なる場合があります。
+このドキュメントは初心者を対象としており、ダウンロードからエンコードまでのワークフローを説明します。
 
 ## ダウンロードと「インストール」
 
@@ -445,5 +445,4 @@ C:\Python313\Lib\site-packages\vapoursynth\plugins   （R74+、pip インスト�
 
 ## 基本ワークフローチュートリアル完了
 
-**問題の報告方法**
-- 問題は [GitHub Issues](https://github.com/iAvoe/OneColumnEncoder/issues) または [NazoRip コメント欄](https://nazorip.site/archives/1593/) から報告できます。報告する前に、問題が本当に 1cenc に起因することを確認してください。トラブルシューティングに役立つ、スクリーンショット、実行時ログのコピー、ffprobe ログなどの補足情報を含めることをお勧めします。
+**問題の報告方法**：README の [Reporting Issues](./README.md#reporting-issues) を参照してください。

@@ -213,5 +213,4 @@ private static string? BuildAudioMuxArgs(EncodingAudioMuxMode mode) => mode swit
 
 ## Профессиональное руководство по рабочему процессу завершено
 
-**Как сообщить о проблеме**
-- Проблемы можно отправлять через [GitHub Issues](https://github.com/iAvoe/OneColumnEncoder/issues) или [комментарии NazoRip](https://nazorip.site/archives/1593/). Перед сообщением убедитесь, что причина связана с 1cenc, и приложите скриншоты, логи выполнения и ffprobe.
+**Как сообщить о проблеме**: см. раздел [Reporting Issues](./README.md#reporting-issues) в README.

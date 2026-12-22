@@ -1,10 +1,10 @@
 # 1cenc Advanced Workflow Tutorial
 
-This document explains Blu-ray format details, features for advanced encoding workflows, usage, and examples. Unlike the basic tutorial, it does not show every step in full. Please note that screenshots are taken in the past and may not reflect the current UI.
+This document explains Blu-ray format details, features for advanced encoding workflows, usage, and examples. Unlike the basic tutorial, it does not show every step in full.
 
 ## Fork (Self-clone)
 
-In simple terms, a fork clones the software's complete current state to create two identical running instances with no clear primary or secondary instance. 1cenc may be among the first encoding programs to support this feature, but the concept is not new: it also appears in Git (version control), VMFork (virtual-machine management), and some PVE online games.
+In simple terms, a fork clones the software's complete current state to create two identical running instances with no clear primary or secondary instance.
 
 **Instance**
 - In computer science, an instance is a concrete realization created from a model or blueprint. Instances based on the same model usually share a data structure, but the values stored in each instance are independent. —Wikipedia
@@ -58,7 +58,7 @@ In simple terms, a fork clones the software's complete current state to create t
 
 ## Blu-ray Format
 
-**Note: Content may originate from illegal sources. Before proceeding, please consult to local and international copyright regulations as well as regional laws regarding the legality of the content itself (such as the US DMCA or EU copyright directives), and opt for resources that are no longer under copyright protection.**
+**Note: Ensure the source content is legal to use under your local copyright laws before proceeding.**
 
 ### File Structure and Encoding Mode Selection
 
@@ -503,7 +503,7 @@ Using the concert source above as an example:
 
 ---
 
-## Advanced Workdlow Tutorial Complete
+## Advanced Workflow Tutorial Complete
 
 ### Unmentioned Content
 - Abnormal Blu-ray formats — conjoined discs, over-segmented discs

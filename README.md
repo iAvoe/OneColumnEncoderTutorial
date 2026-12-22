@@ -87,11 +87,15 @@ The screenshot images and edge functionality in tutorial may differ from latest 
 * **日本語：** [1cenc-tutorial-3-JA](./1cenc-tutorial-3-JA.md)
 * **Русский:** [1cenc-tutorial-3-RU](./1cenc-tutorial-3-RU.md)
 
-## 4. ???
+## 4. Planned | 计划中
 
-**TODO**
 - Abnormal Blu-ray format (over/under-segmented discs) | 异常蓝光格式（肉酱盘、合并盘）
 - FFProbe raw JSON explained | 说明 FFProbe 原生 JSON
+
+## Reporting Issues
+
+- You can report issues via [GitHub Issues](https://github.com/iAvoe/OneColumnEncoder/issues) or the [NazoRip comment section](https://nazorip.site/archives/1593/). Before reporting, please verify the issue is caused by 1cenc. It is best to include screenshots, runtime log copies, ffprobe logs, or other auxiliary information to aid troubleshooting.
+- 可以通过 [GitHub Issues](https://github.com/iAvoe/OneColumnEncoder/issues) 或 [NazoRip 项目评论区](https://nazorip.site/archives/1593/) 反馈。反馈前请确认问题归咎于 1cenc，最好附上截图、运行日志拷贝、ffprobe 日志等辅助信息，以便排查。
 
 ## i18n:
 

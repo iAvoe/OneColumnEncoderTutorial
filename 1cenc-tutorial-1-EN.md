@@ -1,6 +1,6 @@
 # 1cenc Basic Workflow Tutorial
 
-This document is aimed at beginners, explaining the workflow from download to encoding. Please note that screenshots are taken in the past and may not reflect the current UI.
+This document is aimed at beginners, explaining the workflow from download to encoding.
 
 ## Download and "Installation"
 
@@ -123,7 +123,7 @@ In the installer, **you MUST check "Add python.exe to Path"**, otherwise VapourS
 
 ### Install
 
-> **R74+ change:** `vspipe.exe` (and `vapoursynth.exe`) are no longer installed to `C:\Program Files\VapourSynth`; they are placed in Python's `Scripts` folder (e.g., `C:\Python313\Scripts\vspipe.exe`). Plugins are also auto-loaded from `<Python>\Lib\site-packages\vapoursynth\plugins` instead of the old `plugins` folder
+> **R74+ change:** `vspipe.exe` (and `vapoursynth.exe`) are no longer installed to `C:\Program Files\VapourSynth`; they are placed in Python's `Scripts` folder (e.g., `C:\Python313\Scripts\vspipe.exe`). Plugins are also autoloaded from `<Python>\Lib\site-packages\vapoursynth\plugins` instead of the old `plugins` folder
 
 **Method 1 — pip (Recommended for R74+):**
 
@@ -445,5 +445,4 @@ After confirming "Start Sampling", a debug window will pop up, but this time no 
 
 ## Basic Workflow Tutorial Complete
 
-**How to Report Issues**
-- You can report issues via [GitHub Issues](https://github.com/iAvoe/OneColumnEncoder/issues) or the [NazoRip comment section](https://nazorip.site/archives/1593/). Before reporting, please verify the issue is caused by 1cenc. It is best to include screenshots, runtime log copies, ffprobe logs, or other auxiliary information to aid troubleshooting.
+**How to Report Issues**: see [Reporting Issues](./README.md#reporting-issues).
