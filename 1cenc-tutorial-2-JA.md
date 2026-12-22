@@ -427,9 +427,9 @@ Playlist の構成方法と用途に基づき、一般的な構造は次のよ�
 
 1. 1cenc のメイン画面で「キューモード」をクリック
 2. 「Blu-ray をインポートしますか」ダイアログで「確認」を選択
-  - <img src="./img2-all/2-Queue-Mode-Import-Branch.png" alt="キューモードのインポート分岐" width=500 />
+  <img src="./img2-all/2-Queue-Mode-Import-Branch.png" alt="キューモードのインポート分岐" width=500 />
 3. Blu-ray ディスクの `BDMV` フォルダー内にある `PLAYLIST` フォルダーを選択して確認すると、Blu-ray プレイリストセレクターが表示されます。
-  - <img src="./img2-all/3-BDPlaylistSelector.png" alt="Blu-ray プレイリストセレクター 1" width=700 />
+  <img src="./img2-all/3-BDPlaylistSelector.png" alt="Blu-ray プレイリストセレクター 1" width=650 />
 4. 本編動画ストリームがある Cluster を判定します。これは第 1 列にあります
     - 図は先ほどのコンサートソースで、最長時間に基づいて最初の Cluster を選択します
 5. 第 2 列に表示された Playlist から本編に対応するリストを選び、この列の下部にある追加ボタンをクリックします
@@ -439,7 +439,7 @@ Playlist の構成方法と用途に基づき、一般的な構造は次のよ�
 
 **Final Playlist:**
 
-<img src="./img2-all/4-BDPlaylistSelector-1.png" alt="Blu-ray プレイリストセレクター 2" width=700 />
+<img src="./img2-all/ja/4-BDPlaylistSelector-1.png" alt="Blu-ray プレイリストセレクター 2" width=700 />
 
 **キューのインポート完了：**
 
@@ -482,7 +482,7 @@ N 個の入力動画を M 個の出力動画に再分割する（仮想連結 + 
 **仮想連結**
 - すべての動画ソースがすでに 1 本の長い動画ストリームに連結されていると仮定し、最終的なエンコードコマンド生成段階で連結—分割エンコードコマンドを作成します。
 
-<img src="./img2-all/7-RepartConfModal.png" alt="再分割エディター" width=650 />
+<img src="./img2-all/ja/7-RepartConfModal.png" alt="再分割エディター" width=650 />
 
 - 上部：下部左側の入力動画ソースを順番に連結して得られる仮想全体タイムライン
   - 縦線：分割線。最終的な動画キューを作る

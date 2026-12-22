@@ -425,9 +425,9 @@ A tool for quickly importing the feature from a Blu-ray disc structure in Queue 
 
 1. Click "Queue Mode" in the 1cenc main window
 2. Select "Confirm" in the "Import Blu-ray?" dialog
-  - <img src="./img2-all/2-Queue-Mode-Import-Branch.png" alt="Queue Mode import branch" width=500 />
+  <img src="./img2-all/2-Queue-Mode-Import-Branch.png" alt="Queue Mode import branch" width=500 />
 3. Select the `PLAYLIST` folder inside a Blu-ray (`BDMV`) folder and confirm — the Blu-ray playlist selector appears:
-  - <img src="./img2-all/3-BDPlaylistSelector.png" alt="Blu-ray playlist selector 1" width=700 />
+  <img src="./img2-all/3-BDPlaylistSelector.png" alt="Blu-ray playlist selector 1" width=650 />
 4. Identify the cluster containing the feature video stream in the first column
     - The example uses the concert source above, so judge by longest duration — select the first cluster
 5. From the Playlists in the second column, select the feature list and click Add at the bottom of that column
@@ -437,7 +437,7 @@ A tool for quickly importing the feature from a Blu-ray disc structure in Queue 
 
 **Final Playlist:**
 
-<img src="./img2-all/4-BDPlaylistSelector-1.png" alt="Blu-ray playlist selector 2" width=700 />
+<img src="./img2-all/en/4-BDPlaylistSelector-1.png" alt="Blu-ray playlist selector 2" width=700 />
 
 **Queue import complete:**
 
@@ -480,7 +480,7 @@ Used to re-episode N input videos into M output videos (virtual concatenation + 
 **Virtual concatenation**
 - Assumes all sources have already been joined into one long stream; the concat-then-split encoding commands are only created during final command generation
 
-<img src="./img2-all/7-RepartConfModal.png" alt="Repart editor" width=650 />
+<img src="./img2-all/en/7-RepartConfModal.png" alt="Repart editor" width=650 />
 
 - Top: virtual overall timeline, formed by joining the input sources at the lower left in order
   - Vertical lines: split lines, producing the final video queue

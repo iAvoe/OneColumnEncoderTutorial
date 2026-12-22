@@ -418,7 +418,7 @@ DISC4 BDMV/STREAM/
 2. В диалоге «Импортировать Blu-ray?» выберите «Подтвердить».
    <img src="./img2-all/2-Queue-Mode-Import-Branch.png" alt="Ветка импорта Queue Mode" width=500 />
 3. Выберите папку `PLAYLIST` внутри папки Blu-ray (`BDMV`) и подтвердите — появится селектор списков Blu-ray.
-   <img src="./img2-all/3-BDPlaylistSelector.png" alt="Выбор списка Blu-ray 1" width=700 />
+   <img src="./img2-all/3-BDPlaylistSelector.png" alt="Выбор списка Blu-ray 1" width=650 />
 4. В первой колонке определите кластер (Cluster) с потоком основного материала.
     - В примере используется концертный источник выше, репартиция не нужна, поэтому судите по наибольшей длительности — выберите первый кластер.
 5. Во второй колонке выберите Playlist основного материала и нажмите кнопку добавления внизу колонки.
@@ -427,7 +427,7 @@ DISC4 BDMV/STREAM/
     - Здесь решено, что добавлять больше нечего.
 
 **Final Playlist:**
-<img src="./img2-all/4-BDPlaylistSelector-1.png" alt="Выбор списка Blu-ray 2" width=700 />
+<img src="./img2-all/ru/4-BDPlaylistSelector-1.png" alt="Выбор списка Blu-ray 2" width=700 />
 
 **Импорт очереди завершён:**
 <img src="./img2-all/5-BDPlaylistSelector-2.png" alt="Выбор списка Blu-ray 3" width=500 />
@@ -469,7 +469,7 @@ DISC4 BDMV/STREAM/
 **Виртуальное соединение**
 - предполагается, что все источники уже соединены в один длинный поток; команды кодирования «соединение—разделение» создаются только на этапе генерации итоговых команд
 
-<img src="./img2-all/7-RepartConfModal.png" alt="Редактор Repart" width=650 />
+<img src="./img2-all/ru/7-RepartConfModal.png" alt="Редактор Repart" width=650 />
 
 - Сверху: виртуальная общая временная шкала, полученная соединением входных источников слева снизу по порядку
   - Вертикальные линии: разделители, образующие итоговую очередь видео
