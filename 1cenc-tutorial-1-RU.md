@@ -55,13 +55,12 @@
 >          ├── x64-GoogleButteraugli
 >          │   └── ...
 >          ├── SourceQueues
->          │   └── queue_<yyyy-MM-dd>_<hh-mm-ss>.json
->          │   └── concat_<yyyy-MM-dd>_<hh-mm-ss>.txt
+>          │   ├── queue_<yyyy-MM-dd>_<hh-mm-ss>.json
+>          │   ├── concat_<yyyy-MM-dd>_<hh-mm-ss>.txt
 >          │   └── repart_<yyyy-MM-dd>_<hh-mm-ss>.txt
 >          └── EncodingLogs
->              └── upstream_stderr_<yyyy-MM-dd>_<hh-mm-ss>.txt
+>              ├── upstream_stderr_<yyyy-MM-dd>_<hh-mm-ss>.txt
 >              └── dnstream_stderr_<yyyy-MM-dd>_<hh-mm-ss>.txt
-
 
 ---
 
@@ -357,20 +356,20 @@ C:\Python313\Lib\site-packages\vapoursynth\plugins   (R74+, установка �
 
 🖱️ <u>Следуйте порядку настройки / кликов, показанному на изображении ниже, чтобы повторить кодирование</u>
 
-<img src="./img-ru/15-Start-First-Encode-Again.png" alt="Повторный запуск кодирования" width=600 />
+<img src="./img-ru/15-Start-Second-Encode.png" alt="Повторный запуск кодирования" width=800 />
 
 ### Второе кодирование ④ — обзор редактора фильтров
 
 Кнопки редактора фильтров разблокируются после завершения анализа, поскольку некоторые строки зависят от данных источника.
 - Редактор фильтров автоматически выбирает нужную вкладку (здесь программа верхнего уровня — ffmpeg).
 
-<img src="./img-ru/16-Filter-Scribe-Modal.png" alt="Редактор фильтров" width=480 />
+<img src="./img-ru/16-Filter-Scribe-Modal.png" alt="Редактор фильтров" width=1200 />
 
 Параметры отображаются как «N/A», если они не нужны; для переменной частоты кадров или не-квадратных пикселей они генерируются автоматически.
 
 🖱️ <u>Следуя изображению ниже, создайте команду уменьшения разрешения с помощью элементов управления масштабированием, вставьте её в поле параметров фильтра вверху и нажмите «Подтвердить»</u>
 
-<img src="./img-ru/17-Filter-Scribe-Modal-Apply.png" alt="Применение фильтра" width=480 />
+<img src="./img-ru/17-Filter-Scribe-Modal-Apply.png" alt="Применение фильтра" width=1200 />
 
 При сохранении появится диалог подтверждения «Перезаписать ffprobe JSON». Это происходит потому, что изменение разрешения требует пересчёта параметров кодирования.
 

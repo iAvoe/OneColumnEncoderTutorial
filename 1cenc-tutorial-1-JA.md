@@ -57,13 +57,12 @@
 >          ├── x64-GoogleButteraugli
 >          │   └── ...
 >          ├── SourceQueues
->          │   └── queue_<yyyy-MM-dd>_<hh-mm-ss>.json
->          │   └── concat_<yyyy-MM-dd>_<hh-mm-ss>.txt
+>          │   ├── queue_<yyyy-MM-dd>_<hh-mm-ss>.json
+>          │   ├── concat_<yyyy-MM-dd>_<hh-mm-ss>.txt
 >          │   └── repart_<yyyy-MM-dd>_<hh-mm-ss>.txt
 >          └── EncodingLogs
->              └── upstream_stderr_<yyyy-MM-dd>_<hh-mm-ss>.txt
+>              ├── upstream_stderr_<yyyy-MM-dd>_<hh-mm-ss>.txt
 >              └── dnstream_stderr_<yyyy-MM-dd>_<hh-mm-ss>.txt
-
 
 ---
 
@@ -358,20 +357,20 @@ C:\Python313\Lib\site-packages\vapoursynth\plugins   （R74+、pip インスト�
 
 🖱️ <u>以下の画像の設定/クリック順に従って、このエンコードを再実行します</u>
 
-<img src="./img-ja/15-Start-First-Encode-Again.png" alt="エンコードの再開始" width=600 />
+<img src="./img-ja/15-Start-Second-Encode.png" alt="エンコードの再開始" width=1000 />
 
 ### 2 回目のエンコード ④ — フィルターエディターの概要
 
 フィルターエディターのボタンは、解析が完了するとロックが解除されます。これは、一部の行がソースデータに依存するためです。
 - フィルターエディターは自動的にタブを選択します（ここでは上流プログラムは ffmpeg です）
 
-<img src="./img-ja/16-Filter-Scribe-Modal.png" alt="フィルターエディター" width=480 />
+<img src="./img-ja/16-Filter-Scribe-Modal.png" alt="フィルターエディター" width=1200 />
 
 不要なパラメータは「N/A」と表示されます。可変フレームレートや非正方形ピクセル（SAR 修正が必要）などの修正は自動的に生成されます。
 
 🖱️ <u>以下の画像に従って、解像度スケーリングコントロールを使用して縮小コマンドを生成し、それをフィルターパラメータボックスに貼り付けて、「確認」をクリックします</u>
 
-<img src="./img-ja/17-Filter-Scribe-Modal-Apply.png" alt="フィルターエディター適用" width=480 />
+<img src="./img-ja/17-Filter-Scribe-Modal-Apply.png" alt="フィルターエディター適用" width=1200 />
 
 「確認」をクリックして保存すると、「ffprobe JSON を上書き」確認ダイアログが表示されます。これは、解像度変更によりエンコードパラメータの再調整が必要になるためです。
 

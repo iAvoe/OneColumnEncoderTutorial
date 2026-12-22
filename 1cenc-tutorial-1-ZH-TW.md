@@ -57,11 +57,11 @@
 >          ├── x64-GoogleButteraugli
 >          │   └── ...
 >          ├── SourceQueues
->          │   └── queue_<yyyy-MM-dd>_<hh-mm-ss>.json
->          │   └── concat_<yyyy-MM-dd>_<hh-mm-ss>.txt
+>          │   ├── queue_<yyyy-MM-dd>_<hh-mm-ss>.json
+>          │   ├── concat_<yyyy-MM-dd>_<hh-mm-ss>.txt
 >          │   └── repart_<yyyy-MM-dd>_<hh-mm-ss>.txt
 >          └── EncodingLogs
->              └── upstream_stderr_<yyyy-MM-dd>_<hh-mm-ss>.txt
+>              ├── upstream_stderr_<yyyy-MM-dd>_<hh-mm-ss>.txt
 >              └── dnstream_stderr_<yyyy-MM-dd>_<hh-mm-ss>.txt
 
 ---
@@ -357,20 +357,20 @@ C:\Python313\Lib\site-packages\vapoursynth\plugins   （R74+，pip 安裝）
 
 🖱️ <u>依照下圖的配置/點擊順序重新進行此次編碼</u>
 
-<img src="./img-cn/15-Start-First-Encode-Again.png" alt="再啟動首次壓制" width=600 />
+<img src="./img-cn/15-Start-Second-Encode.png" alt="再啟動首次壓制" width=1000 />
 
 ### 再次壓制 ④——濾鏡編輯器一覽
 
 濾鏡編輯器中的一些命令行/腳本行基於分析數據生成，因此它的按鈕只有在完成了“運行影片源分析”後才會解鎖。
 - 濾鏡編輯器會自動選擇標籤頁（此處上遊程序為 ffmpeg）
 
-<img src="./img-cn/16-Filter-Scribe-Modal.png" alt="濾鏡編輯器" width=480 />
+<img src="./img-cn/16-Filter-Scribe-Modal.png" alt="濾鏡編輯器" width=1200 />
 
 圖中大部分濾鏡參數都是“N/A”——因為影片源不需要這些修復，反之如果影片源是可變幀率、非方形象素（需修復 SAR）等情況，則會生成相應的濾鏡命令行。
 
 🖱️ <u>依照下圖控制解析度縮小命令，生成一個縮小命令，然後黏貼到頂部的濾鏡參數框裡，點擊確認</u>
 
-<img src="./img-cn/17-Filter-Scribe-Modal-Apply.png" alt="濾鏡編輯器" width=480 />
+<img src="./img-cn/17-Filter-Scribe-Modal-Apply.png" alt="濾鏡編輯器" width=1200 />
 
 
 點擊確認保存時，會有一個“覆蓋 ffprobe JSON”的確認框出現，這是因為濾鏡會修改影片源的解析度，導致壓製參數構建的依據變更，而需手動校準一次。

@@ -57,11 +57,11 @@
 >          ├── x64-GoogleButteraugli
 >          │   └── ...
 >          ├── SourceQueues
->          │   └── queue_<yyyy-MM-dd>_<hh-mm-ss>.json
->          │   └── concat_<yyyy-MM-dd>_<hh-mm-ss>.txt
+>          │   ├── queue_<yyyy-MM-dd>_<hh-mm-ss>.json
+>          │   ├── concat_<yyyy-MM-dd>_<hh-mm-ss>.txt
 >          │   └── repart_<yyyy-MM-dd>_<hh-mm-ss>.txt
 >          └── EncodingLogs
->              └── upstream_stderr_<yyyy-MM-dd>_<hh-mm-ss>.txt
+>              ├── upstream_stderr_<yyyy-MM-dd>_<hh-mm-ss>.txt
 >              └── dnstream_stderr_<yyyy-MM-dd>_<hh-mm-ss>.txt
 
 ---
@@ -299,7 +299,7 @@ C:\Python313\Lib\site-packages\vapoursynth\plugins   （R74+，pip 安装）
 4. 点击“开始压制”
     - 当然，可以考虑点击“输出文件名与路径”来调整输出位置
 
-<img src="./img-cn/11-Start-First-Encode.png" alt="启动首次压制" width=600 />
+<img src="./img-cn/11-Start-First-Encode.png" alt="启动首次压制" width=800 />
 
 点击“开始压制”后，1cenc 会首先弹出一个压制和封装参数对话框，该对话框支持右键复制文本。
 - 图中是**压制**→**封装**的两段式结构
@@ -357,20 +357,20 @@ C:\Python313\Lib\site-packages\vapoursynth\plugins   （R74+，pip 安装）
 
 🖱️ <u>依照下图的配置/点击顺序重新进行此次编码</u>
 
-<img src="./img-cn/15-Start-First-Encode-Again.png" alt="再启动首次压制" width=600 />
+<img src="./img-cn/15-Start-Second-Encode.png" alt="再启动首次压制" width=1000 />
 
 ### 再次压制 ④——滤镜编辑器一览
 
 滤镜编辑器中的一些命令行/脚本行基于分析数据生成，因此它的按钮只有在完成了“运行视频源分析”后才会解锁。
 - 滤镜编辑器会自动选择标签页（此处上游程序为 ffmpeg）
 
-<img src="./img-cn/16-Filter-Scribe-Modal.png" alt="滤镜编辑器" width=480 />
+<img src="./img-cn/16-Filter-Scribe-Modal.png" alt="滤镜编辑器" width=1200 />
 
 图中大部分滤镜参数都是“N/A”——因为视频源不需要这些修复，反之如果视频源是可变帧率、非方形像素（需修复 SAR）等情况，则会生成相应的滤镜命令行。
 
 🖱️ <u>依照下图控制分辨率缩小命令，生成一个缩小命令，然后粘贴到顶部的滤镜参数框里，点击确认</u>
 
-<img src="./img-cn/17-Filter-Scribe-Modal-Apply.png" alt="滤镜编辑器" width=480 />
+<img src="./img-cn/17-Filter-Scribe-Modal-Apply.png" alt="滤镜编辑器" width=1200 />
 
 
 点击确认保存时，会有一个“覆盖 ffprobe JSON”的确认框出现，这是因为滤镜会修改视频源的分辨率，导致压制参数构建的依据变更，而需手动校准一次。
