@@ -370,6 +370,7 @@ C:\Python313\Lib\site-packages\vapoursynth\plugins   （R74+、pip インスト�
 
 <img src="./img-ja/17-Filter-Scribe-Modal-Apply.png" alt="フィルターエディター適用" width=1200 />
 
+
 「確認」をクリックして保存すると、「ffprobe JSON を上書き」確認ダイアログが表示されます。これは、解像度変更によりエンコードパラメータの再調整が必要になるためです。
 
 🖱️ <u>「ffprobe JSON を更新」をクリックします</u>
