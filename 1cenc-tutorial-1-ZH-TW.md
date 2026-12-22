@@ -297,7 +297,7 @@ C:\Python313\Lib\site-packages\vapoursynth\plugins   （R74+，pip 安裝）
     - 每次選擇新影片源時，1cenc 會自動運行影片分析，否則需要點擊“運行影片源分析”按鈕
     - FFProbe 會被自動選中，因此無需手動點選
 4. 點擊“開始壓制”
-    - 當然，可以考慮點擊“輸出檔案名與路徑”來調整輸出位置
+    - 1cenc 能夠自動命名輸出檔案，因此可以跳過手動指定
 
 <img src="./img-cn/11-Start-First-Encode.png" alt="啟動首次壓制" width=600 />
 

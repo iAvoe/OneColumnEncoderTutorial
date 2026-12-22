@@ -297,7 +297,7 @@ The settings page is the slowest window to open in 1cenc — due to font setting
     - 1cenc auto-analyzes new video sources; otherwise, click "Run Video Source Analysis".
     - FFProbe is automatically selected, so no manual selection is needed
 4. Click "Start Encoding"
-    - You can also click "Output Filename and Path" to adjust the output location
+    - 1cenc can automatically name the output file, so manual specification can be skipped
 
 <img src="./img-en/11-Start-First-Encode.png" alt="Start first encoding" width=600 />
 
