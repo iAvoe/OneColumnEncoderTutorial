@@ -263,8 +263,6 @@ C:\Python313\Lib\site-packages\vapoursynth\plugins   （R74+，pip 安装）
 
 ### 首次启动——设置一览
 
-设置页是 1cenc 中打开最慢的窗口——因为字体设置的加载所致。
-
 <img src="./img-cn/10-Settings.png" alt="设置" width=480 />
 
 #### 默认与建议值

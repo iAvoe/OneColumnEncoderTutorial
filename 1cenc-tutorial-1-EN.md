@@ -263,8 +263,6 @@ These cards differ visually from the default white-background style due to their
 
 ### First Launch — Settings Overview
 
-The settings page is the slowest window to open in 1cenc — due to font settings loading.
-
 <img src="./img-en/10-Settings.png" alt="Settings" width=480 />
 
 #### Defaults and Recommended Values

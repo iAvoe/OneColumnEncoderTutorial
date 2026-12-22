@@ -107,7 +107,7 @@ VapourSynth は Python 環境上で動作します。以下の表を参照する
 | **R73**     | *3.8、3.12+* |
 | **R74→R80** | *3.12+*      |
 
-ダウンロード時には、システムのビット数（x86/64）に応じてバージョンを選択し、"Installer" をダウンロードしてください：
+ダウンロード時には、システムのビット数（x86/64）に応じてバージョンを選択し、“Installer”をダウンロードしてください：
 | タイプ | 説明 | 対象範囲 | 推奨 |
 | --- | --- | --- | --- |
 | **Installer** | 伝統的な `.exe` インストールプログラム | 一般的な Windows ユーザー | ✅ |
@@ -125,14 +125,14 @@ VapourSynth は Python 環境上で動作します。以下の表を参照する
 
 > **R74+ の変更：**`vspipe.exe`（および `vapoursynth.exe`）は `C:\Program Files\VapourSynth` にインストールされず、Python の `Scripts` フォルダー（例：`C:\Python313\Scripts\vspipe.exe`）に配置されます。フィルターも同様に `<Python>\Lib\site-packages\vapoursynth\plugins` から自動読み込みされ、旧 `plugins` ディレクトリは読み込まれません
 
-**方法1——pip（R74+ 推奨）：**
+**方法 1——pip（R74+ 推奨）：**
 
 1. `pip install vapoursynth` を実行し、続いて `vapoursynth config` を実行
-2. CMD または PowerShell を開き、`vspipe --version` を実行して確認——`vspipe.exe` は Python の `Scripts` フォルダーにあり、"Add python.exe to Path" にチェック済みであればそのまま呼び出せます
+2. CMD または PowerShell を開き、`vspipe --version` を実行して確認——`vspipe.exe` は Python の `Scripts`フォルダーにあり、“Add python.exe to Path”にチェック済みであればそのまま呼び出せますす
 
 > 他のプログラムがこの VapourSynth のインストールを見つけられない場合は、`vapoursynth register-legacy-install` を実行してインストール情報をレジストリに書き込めます
 
-**方法2——Windows インストーラー（R73 以前；R74+ でも提供されています）：**
+**方法 2——Windows インストーラー（R73 以前；R74+ でも提供されています）：**
 
 - [VapourSynth リリースページ（GitHub）](https://github.com/vapoursynth/vapoursynth/releases)
   - Portable：ポータブル版で、手動でインストール手順（システム変数の追加など）が必要です。推奨しません。
@@ -262,8 +262,6 @@ C:\Python313\Lib\site-packages\vapoursynth\plugins   （R74+、pip インスト�
 ---
 
 ### 初回起動 — 設定の概要
-
-設定ページは 1cenc で最も開くのが遅いウィンドウです — フォント設定の読み込みが原因です。
 
 <img src="./img-ja/10-Settings.png" alt="設定" width=480 />
 
